@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planet Recruiting-Prozess</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Adobe Fonts & Google Material Icons -->
+    <link rel="stylesheet" href="https://use.typekit.net/acp0zrh.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    
+    <style>
+        /* Planet UI Custom Styles */
+        body {
+            font-family: "neue-haas-grotesk-display", sans-serif;
+            background-color: #F5F5F5;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0000FF;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0000CC;
+        }
+
+        /* Custom Colors for Tailwind */
+        .bg-planet-blue { background-color: #0000FF; }
+        .text-planet-blue { color: #0000FF; }
+        .border-planet-blue { border-color: #0000FF; }
+        .ring-planet-blue { --tw-ring-color: #0000FF; }
+
+        .bg-planet-lime { background-color: #D4FF00; }
+        .text-planet-lime { color: #D4FF00; }
+        .border-planet-lime { border-color: #D4FF00; }
+        
+        /* Custom styles for the timeline */
+        .timeline-item .timeline-icon {
+            transition: all 0.3s ease-in-out;
+        }
+        .timeline-item:hover .timeline-icon {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-planet-blue shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-white font-bold text-2xl">Planet</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Process Container -->
+            <div class="bg-white rounded-xl border border-gray-200 shadow-md p-6 sm:p-8 lg:p-12">
+                <div class="text-center mb-12">
+                    <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight">Planet Recruiting-Prozess</h1>
+                    <p class="mt-2 text-lg text-gray-600">Ein Überblick über die Schritte und Optimierungspotenziale.</p>
+                </div>
+
+                <!-- Timeline -->
+                <div class="relative">
+                    <!-- The vertical line -->
+                    <div class="absolute left-1/2 -translate-x-1/2 h-full w-0.5 bg-gray-200" aria-hidden="true"></div>
+
+                    <div class="space-y-12">
+                        
+                        <!-- Timeline Item: Bedarfsfeststellung -->
+                        <div class="relative flex items-center justify-center timeline-item">
+                            <div class="w-full md:w-1/2 md:pr-8 text-right">
+                                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                                    <h3 class="text-xl font-bold text-planet-blue">1. Bedarfsfeststellung</h3>
+                                    <p class="mt-2 text-gray-600">Die Führungskraft stellt fest, dass eine neue Stelle benötigt wird und initiiert den Prozess.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 -translate-x-1/2 w-12 h-12 bg-planet-blue rounded-full flex items-center justify-center text-white timeline-icon">
+                                <span class="material-icons-outlined">psychology</span>
+                            </div>
+                            <div class="w-1/2 pl-8 hidden md:block"></div>
+                        </div>
+
+                        <!-- Timeline Item: Stellenanforderungen -->
+                        <div class="relative flex items-center justify-center timeline-item">
+                             <div class="w-1/2 pr-8 hidden md:block"></div>
+                             <div class="absolute left-1/2 -translate-x-1/2 w-12 h-12 bg-planet-blue rounded-full flex items-center justify-center text-white timeline-icon">
+                                <span class="material-icons-outlined">edit_document</span>
+                            </div>
+                            <div class="w-full md:w-1/2 md:pl-8 text-left">
+                                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                                    <h3 class="text-xl font-bold text-planet-blue">2. Formular »Stellenanforderungen«</h3>
+                                    <p class="mt-2 text-gray-600">Die Führungskraft füllt das Google Doc Formular mit allen relevanten Details zur Stelle aus.</p>
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfpuUmznum1MyE5Fl_Jz0kFoRsFpDUiUidCLwNszj1QofHKeg/viewform?usp=sharing&ouid=104685264486891535066" target="_blank" class="inline-block mt-4 bg-planet-blue text-white px-4 py-2 rounded-md shadow-md hover:scale-105 hover:shadow-lg transition-all duration-300">
+                                        Zum Formular
+                                    </a>
+                                    <div class="mt-4 border-l-4 border-planet-lime bg-lime-50 p-4 rounded-r-lg">
+                                        <h4 class="font-bold text-gray-800 flex items-center"><span class="material-icons-outlined text-yellow-500 mr-2">lightbulb</span>Optimierungsvorschläge</h4>
+                                        <ul class="list-disc list-inside mt-2 text-sm space-y-2 text-gray-700">
+                                            <li>Gehaltsvorstellung als Range (von–bis) angeben. <br><span class="text-xs text-gray-500">(Verantw.: Katrin, Bis: 01.10.25)</span></li>
+                                            <li>Punkt »Arbeitsproben erforderlich« hinzufügen. <br><span class="text-xs text-gray-500">(Verantw.: Katrin, Bis: 01.10.25)</span></li>
+                                            <li>Festlegen wer an den einzelnen Runden teilnehmen soll. Alternativen angeben, wenn Wunschperson krank oder im Urlaub ist. <br><span class="text-xs text-gray-500">(Verantw.: Katrin, Bis: 01.10.25)</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item: Budgetfreigabe -->
+                        <div class="relative flex items-center justify-center timeline-item">
+                            <div class="w-full md:w-1/2 md:pr-8 text-right">
+                                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                                    <h3 class="text-xl font-bold text-planet-blue">3. Budgetfreigabe</h3>
+                                    <p class="mt-2 text-gray-600">Der im Formular angegebene Gehaltsvorschlag wird geprüft und freigegeben.</p>
+                                     <div class="mt-4 border-l-4 border-planet-lime bg-lime-50 p-4 rounded-r-lg">
+                                        <h4 class="font-bold text-gray-800 flex items-center"><span class="material-icons-outlined text-yellow-500 mr-2">lightbulb</span>Optimierungsvorschlag</h4>
+                                        <p class="mt-2 text-sm text-gray-700">Eine klare Verantwortlichkeit definieren: Wer gibt das Budget final frei?</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 -translate-x-1/2 w-12 h-12 bg-planet-blue rounded-full flex items-center justify-center text-white timeline-icon">
+                                <span class="material-icons-outlined">approval</span>
+                            </div>
+                            <div class="w-1/2 pl-8 hidden md:block"></div>
+                        </div>
+                        
+                        <!-- Timeline Item: Stellenausschreibung -->
+                        <div class="relative flex items-center justify-center timeline-item">
+                             <div class="w-1/2 pr-8 hidden md:block"></div>
+                             <div class="absolute left-1/2 -translate-x-1/2 w-12 h-12 bg-planet-blue rounded-full flex items-center justify-center text-white timeline-icon">
+                                <span class="material-icons-outlined">description</span>
+                            </div>
+                            <div class="w-full md:w-1/2 md:pl-8 text-left">
+                                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                                    <h3 class="text-xl font-bold text-planet-blue">4. Text & Screeningfragen</h3>
+                                    <p class="mt-2 text-gray-600">Ein erster Entwurf des Ausschreibungstextes wird mit einem GPT erstellt. Optional werden Screeningfragen auf Basis des Formulars generiert.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                         <!-- Timeline Item: Veröffentlichung -->
+                        <div class="relative flex items-center justify-center timeline-item">
+                            <div class="w-full md:w-1/2 md:pr-8 text-right">
+                                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                                    <h3 class="text-xl font-bold text-planet-blue">5. Veröffentlichung</h3>
+                                    <p class="mt-2 text-gray-600">Die fertige Stellenausschreibung wird auf relevanten Kanälen wie Indeed, der Webseite etc. publiziert.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 -translate-x-1/2 w-12 h-12 bg-planet-blue rounded-full flex items-center justify-center text-white timeline-icon">
+                                <span class="material-icons-outlined">campaign</span>
+                            </div>
+                            <div class="w-1/2 pl-8 hidden md:block"></div>
+                        </div>
+
+                        <!-- Timeline Item: Bewerbung & Screening -->
+                        <div class="relative flex items-center justify-center timeline-item">
+                             <div class="w-1/2 pr-8 hidden md:block"></div>
+                             <div class="absolute left-1/2 -translate-x-1/2 w-12 h-12 bg-planet-blue rounded-full flex items-center justify-center text-white timeline-icon">
+                                <span class="material-icons-outlined">filter_alt</span>
+                            </div>
+                            <div class="w-full md:w-1/2 md:pl-8 text-left">
+                                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                                    <h3 class="text-xl font-bold text-planet-blue">6. Bewerbungseingang & Screening</h3>
+                                    <p class="mt-2 text-gray-600">Bewerbungen gehen über ein Formular oder per Mail ein und werden in Personio angelegt. Es folgt ein automatisches (optional) und danach ein manuelles Screening durch HR. Unpassende Bewerber erhalten eine Absage.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item: Gespräche -->
+                        <div class="relative flex items-center justify-center timeline-item">
+                            <div class="w-full md:w-1/2 md:pr-8 text-right">
+                                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                                    <h3 class="text-xl font-bold text-planet-blue">7. Interview-Phase</h3>
+                                    <p class="mt-2 text-gray-600">HR koordiniert die Termine und erstellt Evaluationsbögen für bis zu drei Gesprächsrunden. Nach jeder Runde wird eine "Hopp oder Topp"-Entscheidung getroffen. Falls gewünscht, wird eine Testaufgabe versendet.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 -translate-x-1/2 w-12 h-12 bg-planet-blue rounded-full flex items-center justify-center text-white timeline-icon">
+                                <span class="material-icons-outlined">groups</span>
+                            </div>
+                            <div class="w-1/2 pl-8 hidden md:block"></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Sonstige Optimierungsvorschläge -->
+                <div class="mt-20 pt-12 border-t border-gray-200">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold text-gray-900">Sonstige Optimierungsvorschläge</h2>
+                        <p class="mt-2 text-lg text-gray-600">Weitere Ideen zur Prozessverbesserung.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        
+                        <!-- Card 1 -->
+                        <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 hover:scale-105">
+                            <div class="flex items-center">
+                                <span class="material-icons-outlined text-planet-blue text-3xl">model_training</span>
+                                <h4 class="ml-3 font-bold text-lg">Gemini statt ChatGPT</h4>
+                            </div>
+                            <p class="mt-3 text-gray-600">Nutzung von Gemini für die Texterstellung – kostengünstiger und datensicherer.</p>
+                            <div class="mt-4 text-sm text-gray-500">
+                                <p><span class="font-semibold text-gray-700">Verantwortlich:</span> Katrin (HR)</p>
+                                <p><span class="font-semibold text-gray-700">Deadline:</span> 10.10.25</p>
+                                <p><span class="font-semibold text-gray-700">Schulung bis:</span> 30.09.25 (durch Katrin)</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 hover:scale-105">
+                            <div class="flex items-center">
+                                <span class="material-icons-outlined text-planet-blue text-3xl">sync_alt</span>
+                                <h4 class="ml-3 font-bold text-lg">Automatisierung</h4>
+                            </div>
+                            <p class="mt-3 text-gray-600">Automatischer Datentransfer zwischen den Plattformen (Personio, GPT, Google Formular, etc.) und weitere Automatisierung des Prozesses.</p>
+                            <div class="mt-4 text-sm text-gray-500">
+                                <p><span class="font-semibold text-gray-700">Verantwortlich:</span> Sina</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 hover:scale-105">
+                            <div class="flex items-center">
+                                <span class="material-icons-outlined text-planet-blue text-3xl">video_camera_front</span>
+                                <h4 class="ml-3 font-bold text-lg">Neues Job-Video</h4>
+                            </div>
+                            <p class="mt-3 text-gray-600">Erstellung eines neuen, allgemeineren Videos für die Jobseite auf Inuvet.com (nicht nur auf "Sales" fokussiert).</p>
+                            <div class="mt-4 text-sm text-gray-500">
+                                <p><span class="font-semibold text-gray-700">Verantwortlich:</span> Micha (Design)</p>
+                                <p><span class="font-semibold text-gray-700">Deadline:</span> 10.10.25</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
+
